@@ -1,3 +1,3 @@
 export default {
-  "buildId": "24c32efe347b"
+  "buildId": "6130fe9861a7"
 }
