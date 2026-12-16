@@ -1,4 +1,16 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ai-Productivity on All about Raspberry Pi</title><link>https://hugozhu.site/tags/ai-productivity/</link><description>Recent content in Ai-Productivity on All about Raspberry Pi</description><generator>Hugo</generator><language>en</language><lastBuildDate>Sun, 30 Aug 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hugozhu.site/tags/ai-productivity/index.xml" rel="self" type="application/rss+xml"/><item><title>从三小时到十五分钟：我把周报蒸馏成了一个 Skill</title><link>https://hugozhu.site/post/2026/376-weekly-report-distilled-into-a-skill/</link><pubDate>Sun, 30 Aug 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/376-weekly-report-distilled-into-a-skill/</guid><description>&lt;blockquote&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ai-Productivity on All about Raspberry Pi</title><link>https://hugozhu.site/tags/ai-productivity/</link><description>Recent content in Ai-Productivity on All about Raspberry Pi</description><generator>Hugo</generator><language>en</language><lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hugozhu.site/tags/ai-productivity/index.xml" rel="self" type="application/rss+xml"/><item><title>用好 AI，提示词就两招：目标要放大，规则要压缩</title><link>https://hugozhu.site/post/2026/466-maximize-goal-minimize-rules/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/466-maximize-goal-minimize-rules/</guid><description>&lt;p&gt;同一件事，两种交代方式。&lt;/p&gt;
+&lt;p&gt;第一种：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;帮我优化这段代码，检查一下性能，修复可能存在的问题。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;第二种：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;把这段代码优化到生产级质量。要求：功能不回退、性能最优、代码简洁、通过测试。自主分析、修改和验证，直到达到目标。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;第一种看起来更「负责」——你交代了要做什么、查什么、修什么，一条不落。第二种反而更短，短到有点像甩手。&lt;/p&gt;
+&lt;p&gt;但真跑起来，第二种拿回来的东西往往好一截。&lt;/p&gt;
+&lt;p&gt;差别不在措辞，不在客气或者凶。差别在于：&lt;strong&gt;第一种在规定动作，第二种在定义结果。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hugozhu.site/img/2026/maximize-goal-minimize-rules.png"&gt;&lt;img src="https://hugozhu.site/img/2026/maximize-goal-minimize-rules-thumb.jpg" alt="Maximize the Goal, Minimize the Rules"&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>从三小时到十五分钟：我把周报蒸馏成了一个 Skill</title><link>https://hugozhu.site/post/2026/376-weekly-report-distilled-into-a-skill/</link><pubDate>Sun, 30 Aug 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/376-weekly-report-distilled-into-a-skill/</guid><description>&lt;blockquote&gt;
 &lt;p&gt;岗位真实，人名与数据已脱敏。这是一篇可以被复制的实践——文末有千问办公实操路径。&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;我是某条业务线的一号位，每周要向 CEO 汇报商业化、产品与组织三条线的进展。10 位直接下属，周报形态五花八门——有人发长文消息，有人甩一个文档链接，有人发文件附件；同一个指标，业务线和 BI 各有一个数，谁也不服谁。&lt;/p&gt;

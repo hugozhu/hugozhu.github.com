@@ -1,4 +1,16 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Harness-Engineering on All about Raspberry Pi</title><link>https://hugozhu.site/tags/harness-engineering/</link><description>Recent content in Harness-Engineering on All about Raspberry Pi</description><generator>Hugo</generator><language>en</language><lastBuildDate>Tue, 03 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hugozhu.site/tags/harness-engineering/index.xml" rel="self" type="application/rss+xml"/><item><title>知识编译最佳工程实践</title><link>https://hugozhu.site/post/2026/447-knowledge-compilation-engineering-best-practices/</link><pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/447-knowledge-compilation-engineering-best-practices/</guid><description>&lt;p&gt;前阵子给工作助理 Muse 算账的时候，我发现一个很尴尬的数字：它每天写一篇工作日记，最早的做法是让模型带着工具自己去翻素材，一次要烧掉约 83 万 token，因为同一份上下文被来回重发了 9 次左右。改成「代码先把素材采齐、模型只调用一次」之后，降到约 6 万 token，耗时几乎不变。&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Harness-Engineering on All about Raspberry Pi</title><link>https://hugozhu.site/tags/harness-engineering/</link><description>Recent content in Harness-Engineering on All about Raspberry Pi</description><generator>Hugo</generator><language>en</language><lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hugozhu.site/tags/harness-engineering/index.xml" rel="self" type="application/rss+xml"/><item><title>用好 AI，提示词就两招：目标要放大，规则要压缩</title><link>https://hugozhu.site/post/2026/466-maximize-goal-minimize-rules/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/466-maximize-goal-minimize-rules/</guid><description>&lt;p&gt;同一件事，两种交代方式。&lt;/p&gt;
+&lt;p&gt;第一种：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;帮我优化这段代码，检查一下性能，修复可能存在的问题。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;第二种：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;把这段代码优化到生产级质量。要求：功能不回退、性能最优、代码简洁、通过测试。自主分析、修改和验证，直到达到目标。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;第一种看起来更「负责」——你交代了要做什么、查什么、修什么，一条不落。第二种反而更短，短到有点像甩手。&lt;/p&gt;
+&lt;p&gt;但真跑起来，第二种拿回来的东西往往好一截。&lt;/p&gt;
+&lt;p&gt;差别不在措辞，不在客气或者凶。差别在于：&lt;strong&gt;第一种在规定动作，第二种在定义结果。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hugozhu.site/img/2026/maximize-goal-minimize-rules.png"&gt;&lt;img src="https://hugozhu.site/img/2026/maximize-goal-minimize-rules-thumb.jpg" alt="Maximize the Goal, Minimize the Rules"&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>知识编译最佳工程实践</title><link>https://hugozhu.site/post/2026/447-knowledge-compilation-engineering-best-practices/</link><pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/447-knowledge-compilation-engineering-best-practices/</guid><description>&lt;p&gt;前阵子给工作助理 Muse 算账的时候，我发现一个很尴尬的数字：它每天写一篇工作日记，最早的做法是让模型带着工具自己去翻素材，一次要烧掉约 83 万 token，因为同一份上下文被来回重发了 9 次左右。改成「代码先把素材采齐、模型只调用一次」之后，降到约 6 万 token，耗时几乎不变。&lt;/p&gt;
 &lt;p&gt;省钱只是表面。更让我在意的是，第一种做法里模型每次都在 &lt;strong&gt;重新理解同一批原始消息&lt;/strong&gt;：谁是谁、哪句话是承诺、哪件事已经关掉了。理解了一遍又扔掉，下次再来一遍，而且每次理解的结果还不完全一样。&lt;/p&gt;
 &lt;p&gt;这件事让我对知识编译（Knowledge Compilation）形成了一个明确的判断：&lt;/p&gt;
 &lt;blockquote&gt;
