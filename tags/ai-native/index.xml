@@ -1,4 +1,13 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ai-Native on All about Raspberry Pi</title><link>https://hugozhu.site/tags/ai-native/</link><description>Recent content in Ai-Native on All about Raspberry Pi</description><generator>Hugo</generator><language>en</language><lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hugozhu.site/tags/ai-native/index.xml" rel="self" type="application/rss+xml"/><item><title>用好 AI，提示词就两招：目标要放大，规则要压缩</title><link>https://hugozhu.site/post/2026/466-maximize-goal-minimize-rules/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/466-maximize-goal-minimize-rules/</guid><description>&lt;p&gt;同一件事，两种交代方式。&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ai-Native on All about Raspberry Pi</title><link>https://hugozhu.site/tags/ai-native/</link><description>Recent content in Ai-Native on All about Raspberry Pi</description><generator>Hugo</generator><language>en</language><lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hugozhu.site/tags/ai-native/index.xml" rel="self" type="application/rss+xml"/><item><title>你的 Agent 改完，到底变好了没有？</title><link>https://hugozhu.site/post/2026/467-agent-eval-hillclimbing-practice/</link><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/467-agent-eval-hillclimbing-practice/</guid><description>&lt;p&gt;我们的数字员工有一套不算简陋的评测：四千多条单测，三十多条从线上真实对话里抽出来的回放用例，部署前自动对比新旧版本，上线后盯着负面信号，变差就自动回滚。&lt;/p&gt;
+&lt;p&gt;可就在最近两天，它连着出了三个问题，&lt;strong&gt;全是人用眼睛发现的，评测一条都没拦住&lt;/strong&gt;：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;老板问「进展呢」，任务明明在跑。它看到状态字段是 dispatched，回了一句「worker 一直没接上，要不要重派？」&lt;/li&gt;
+&lt;li&gt;老板说「让内容运营出个选题」，它其实已经把活派出去了，嘴上却回「没发出去」。&lt;/li&gt;
+&lt;li&gt;它替老板给一个审批 bot 下指令「这两单通过」，发出去的消息类型却是「提问」，而且没带老板原话。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;原因不复杂：这三个都是新功能，回放用例里 &lt;strong&gt;一条都没有覆盖&lt;/strong&gt;；而已有的判分大多在查「别说什么」，很少查「说的和做的是否一致」。&lt;/p&gt;
+&lt;p&gt;所以这篇想讲清楚一件事：&lt;strong&gt;有评测，不等于评测在量你真正关心的东西。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hugozhu.site/img/2026/agent-eval-hillclimbing-practice.png"&gt;&lt;img src="https://hugozhu.site/img/2026/agent-eval-hillclimbing-practice-thumb.jpg" alt="Did Your Agent Actually Get Better"&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>用好 AI，提示词就两招：目标要放大，规则要压缩</title><link>https://hugozhu.site/post/2026/466-maximize-goal-minimize-rules/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/466-maximize-goal-minimize-rules/</guid><description>&lt;p&gt;同一件事，两种交代方式。&lt;/p&gt;
 &lt;p&gt;第一种：&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;帮我优化这段代码，检查一下性能，修复可能存在的问题。&lt;/p&gt;
