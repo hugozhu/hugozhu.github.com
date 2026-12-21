@@ -1,4 +1,15 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Agent-Builder on All about Raspberry Pi</title><link>https://hugozhu.site/tags/agent-builder/</link><description>Recent content in Agent-Builder on All about Raspberry Pi</description><generator>Hugo</generator><language>en</language><lastBuildDate>Wed, 19 Aug 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hugozhu.site/tags/agent-builder/index.xml" rel="self" type="application/rss+xml"/><item><title>Agent Spec 是数字员工的劳动合同</title><link>https://hugozhu.site/post/2026/357-agent-spec-labor-contract/</link><pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/357-agent-spec-labor-contract/</guid><description>&lt;p&gt;前几天有人问我：Agent Builder 的终局是什么？&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Agent-Builder on All about Raspberry Pi</title><link>https://hugozhu.site/tags/agent-builder/</link><description>Recent content in Agent-Builder on All about Raspberry Pi</description><generator>Hugo</generator><language>en</language><lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hugozhu.site/tags/agent-builder/index.xml" rel="self" type="application/rss+xml"/><item><title>我的 2026 年终总结：从让 AI 写代码，到让 AI 把事情做完</title><link>https://hugozhu.site/post/2026/472-2026-year-in-review/</link><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/472-2026-year-in-review/</guid><description>&lt;p&gt;前几天，ChatGPT 给我发了一份年度回顾，标题叫《Your 2026 with ChatGPT》。&lt;/p&gt;
+&lt;p&gt;它用第三人称总结我的一年，开头那句是：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;你越来越不关心 AI 能不能回答问题，而越来越关心 AI 能不能独立完成一件事，并且持续把它做得更好。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;我的第一反应不是总结得好，而是一种荒诞感：我花了一整年研究怎么让 AI 把事情做完，年底，AI 把「总结我的一年」这件事做完了。&lt;/p&gt;
+&lt;p&gt;连年度关键词、颁奖典礼和 2027 年的预测，都一并交付。&lt;/p&gt;
+&lt;p&gt;但往下读，我开始不满意。它记录了我的问题，可问题不等于回答。&lt;/p&gt;
+&lt;p&gt;有些问题我今年已经用真实数据验证过了，有些被我自己推翻过，而它对我 2027 年的预测，我打算亲手修正。&lt;/p&gt;
+&lt;p&gt;AI 可以总结我的一年，但这一年的判断，只能我自己负责。&lt;/p&gt;
+&lt;p&gt;所以我决定自己写这篇总结：把那份回顾当索引，把 2026 重新走一遍——我在想什么、做了什么判断、验证了什么、2027 想干什么。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hugozhu.site/img/2026/2026-year-in-review.png"&gt;&lt;img src="https://hugozhu.site/img/2026/2026-year-in-review-thumb.jpg" alt="My 2026 in Review: From Letting AI Write Code to Letting AI Finish the Work"&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Agent Spec 是数字员工的劳动合同</title><link>https://hugozhu.site/post/2026/357-agent-spec-labor-contract/</link><pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/357-agent-spec-labor-contract/</guid><description>&lt;p&gt;前几天有人问我：Agent Builder 的终局是什么？&lt;/p&gt;
 &lt;p&gt;我没直接回答，先让他做了个实验：在 Builder 里输入一句话——「帮我创建一个采购数字员工」。&lt;/p&gt;
 &lt;p&gt;Builder 吐出来一份 YAML：&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-yaml" data-lang="yaml"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nt"&gt;employee&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt;

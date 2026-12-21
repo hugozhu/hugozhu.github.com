@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ai-Agent on All about Raspberry Pi</title><link>https://hugozhu.site/tags/ai-agent/</link><description>Recent content in Ai-Agent on All about Raspberry Pi</description><generator>Hugo</generator><language>en</language><lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hugozhu.site/tags/ai-agent/index.xml" rel="self" type="application/rss+xml"/><item><title>我用 Orca 自动化审批：同事把单子发给数字员工一粟，我只要回一句同意</title><link>https://hugozhu.site/post/2026/471-orca-approval-automation/</link><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/471-orca-approval-automation/</guid><description>&lt;p&gt;周一上午 10 点，我在开会。钉钉里弹出一粟的消息：&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI Agent on All about Raspberry Pi</title><link>https://hugozhu.site/tags/ai-agent/</link><description>Recent content in AI Agent on All about Raspberry Pi</description><generator>Hugo</generator><language>en</language><lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hugozhu.site/tags/ai-agent/index.xml" rel="self" type="application/rss+xml"/><item><title>我用 Orca 自动化审批：同事把单子发给数字员工一粟，我只要回一句同意</title><link>https://hugozhu.site/post/2026/471-orca-approval-automation/</link><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/471-orca-approval-automation/</guid><description>&lt;p&gt;周一上午 10 点，我在开会。钉钉里弹出一粟的消息：&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;同事发来 1 张阿里内网审批单，原话大意：「同事发来一个发布审批链接，希望主管帮忙批复。」&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -8,7 +8,18 @@
 &lt;p&gt;整个过程里，我没有打开过那个审批系统的网页。&lt;/p&gt;
 &lt;p&gt;而在这条消息之外，还有另一类审批根本不需要等我回话。今天上午，一个叫「审批分派器」的定时任务扫完未读邮件，自动批了半天年休假（余额充足），把「待审批」列表清空——我是看到它发来的回执才知道的。&lt;/p&gt;
 &lt;p&gt;这两件事背后是同一个 bot：&lt;code&gt;~/.orca/bots/internal-approvals&lt;/code&gt; 里的「阿里内网审批」，和它前面的数字员工一粟。&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hugozhu.site/img/2026/orca-approval-automation.png"&gt;&lt;img src="https://hugozhu.site/img/2026/orca-approval-automation-thumb.jpg" alt="Automating Approvals with Orca: A Three-Tier Delegation Model"&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>AI 怎么帮我修好家里网络：一次从日志到直连的排障复盘</title><link>https://hugozhu.site/post/2026/465-ai-assisted-home-network-fix/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/465-ai-assisted-home-network-fix/</guid><description>&lt;p&gt;12 月 16 日上午，我本来只是想让 AI 帮我查一下 ClickHouse 里有哪些表。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hugozhu.site/img/2026/orca-approval-automation.png"&gt;&lt;img src="https://hugozhu.site/img/2026/orca-approval-automation-thumb.jpg" alt="Automating Approvals with Orca: A Three-Tier Delegation Model"&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>我的 2026 年终总结：从让 AI 写代码，到让 AI 把事情做完</title><link>https://hugozhu.site/post/2026/472-2026-year-in-review/</link><pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/472-2026-year-in-review/</guid><description>&lt;p&gt;前几天，ChatGPT 给我发了一份年度回顾，标题叫《Your 2026 with ChatGPT》。&lt;/p&gt;
+&lt;p&gt;它用第三人称总结我的一年，开头那句是：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;你越来越不关心 AI 能不能回答问题，而越来越关心 AI 能不能独立完成一件事，并且持续把它做得更好。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;我的第一反应不是总结得好，而是一种荒诞感：我花了一整年研究怎么让 AI 把事情做完，年底，AI 把「总结我的一年」这件事做完了。&lt;/p&gt;
+&lt;p&gt;连年度关键词、颁奖典礼和 2027 年的预测，都一并交付。&lt;/p&gt;
+&lt;p&gt;但往下读，我开始不满意。它记录了我的问题，可问题不等于回答。&lt;/p&gt;
+&lt;p&gt;有些问题我今年已经用真实数据验证过了，有些被我自己推翻过，而它对我 2027 年的预测，我打算亲手修正。&lt;/p&gt;
+&lt;p&gt;AI 可以总结我的一年，但这一年的判断，只能我自己负责。&lt;/p&gt;
+&lt;p&gt;所以我决定自己写这篇总结：把那份回顾当索引，把 2026 重新走一遍——我在想什么、做了什么判断、验证了什么、2027 想干什么。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hugozhu.site/img/2026/2026-year-in-review.png"&gt;&lt;img src="https://hugozhu.site/img/2026/2026-year-in-review-thumb.jpg" alt="My 2026 in Review: From Letting AI Write Code to Letting AI Finish the Work"&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>AI 怎么帮我修好家里网络：一次从日志到直连的排障复盘</title><link>https://hugozhu.site/post/2026/465-ai-assisted-home-network-fix/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/465-ai-assisted-home-network-fix/</guid><description>&lt;p&gt;12 月 16 日上午，我本来只是想让 AI 帮我查一下 ClickHouse 里有哪些表。&lt;/p&gt;
 &lt;p&gt;AI 先用 &lt;code&gt;clickhouse-client.sh&lt;/code&gt; 查到了 &lt;code&gt;hugozhu&lt;/code&gt; 库下的三张表，接着顺着我的追问看 &lt;code&gt;apisix&lt;/code&gt; 访问日志、区分外部扫描和正常流量，又帮我确认 &lt;code&gt;192.168.1.12&lt;/code&gt; 到底是哪台机器、哪个容器、开了什么端口。最后我们一路查到 Tailscale 的 exit node、DERP 中继和路由器上的 Clash 透明代理，找到并修好了 ChatGPT 访问只有几十 KB/s 的根因。&lt;/p&gt;
 &lt;p&gt;整个过程我没有手工敲几条命令去「试」，而是一句一句地问，AI 一句一句地查证。修完之后，它还帮我把过程写成了一份脱敏的 README。&lt;/p&gt;
 &lt;p&gt;这篇不是教程，而是这次人机协作排障的完整复盘：AI 在哪些环节真正帮上了忙，哪些地方仍然要人来决策，以及它为什么能比「搜一条 Clash 规则」走得更远。&lt;/p&gt;
