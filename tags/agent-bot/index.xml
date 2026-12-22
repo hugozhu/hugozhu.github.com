@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Agent-Bot on All about Raspberry Pi</title><link>https://hugozhu.site/tags/agent-bot/</link><description>Recent content in Agent-Bot on All about Raspberry Pi</description><generator>Hugo</generator><language>en</language><lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hugozhu.site/tags/agent-bot/index.xml" rel="self" type="application/rss+xml"/><item><title>SkyDive 不是 RPA 的升级版：从模拟人的操作，到 Agent 理解任务</title><link>https://hugozhu.site/post/2026/skydive-rpa-to-agent-bot/</link><pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate><guid>https://hugozhu.site/post/2026/skydive-rpa-to-agent-bot/</guid><description>&lt;p&gt;12 月 14 日，我正在打磨微信小钉那篇文章的终稿——一个挂在 Orca 里、替我操作微信小号的桌面 GUI Agent，第二天发布。&lt;/p&gt;
+&lt;p&gt;同一天，OpenAI 发布了 Skydive，官方标语只有一句：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Use your computer at the speed of thought.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;它不是一个独立的新产品，而是嵌在 ChatGPT 桌面版里的新界面：你说话，它看着你的整个屏幕，直接动手操作你的电脑。&lt;/p&gt;
+&lt;p&gt;我打开发布页，最抓人的不是标语，是这句描述：它经常在你还没说完完整需求时，就已经开始做第一步。&lt;/p&gt;
+&lt;p&gt;朋友圈里做自动化的同行，第一反应高度一致：「这是下一代 RPA。」有人补了一句：「RPA 行业要完了。」&lt;/p&gt;
+&lt;p&gt;这个判断不算错。如果把 RPA 定义成「替人操作电脑的软件」，SkyDive 当然是有史以来最强的 RPA。但定义决定结论，我想用一个更严格的定义。&lt;/p&gt;
+&lt;p&gt;我基本认同，但我会把这个判断说得更准确一点：&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;SkyDive 不是简单地升级了 RPA，而是让传统 RPA 的技术范式开始过时。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;核心变化是：从「模拟人的操作」转向「Agent 理解任务并自主完成操作」。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hugozhu.site/img/2026/skydive-rpa-to-agent-bot.png"&gt;&lt;img src="https://hugozhu.site/img/2026/skydive-rpa-to-agent-bot-thumb.jpg" alt="SkyDive Is Not an RPA Upgrade: From Simulating Actions to Agents Completing Tasks"&gt;&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
